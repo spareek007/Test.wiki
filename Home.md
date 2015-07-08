@@ -1,4 +1,4 @@
 Welcome to the Test wiki!
 ### Trying to test wiki for single source document
 
-> hi> 
+> hi> `<alert ('Hi')>`
